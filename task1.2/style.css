@@ -1,0 +1,121 @@
+/* إعدادات الصفر الافتراضية */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.Form-page {
+    width: 100%;
+    background-color: #eeeaea;
+}
+
+.doctor-img {
+    display: inline-block;
+    width: 45%;          
+    vertical-align: top;
+}
+
+.doctor-img img {
+    width: 100%;
+    display: block;
+}
+
+.appointment-form {
+    display: inline-block;
+    width:45%;          
+    vertical-align: top;
+    padding: 10px;       
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
+
+/* العنوان والخط */
+.appointment-form h2 {
+    font-size: 24px;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.form-divider {
+    height: 2px;
+    background-color: #e61313;
+    width: 70%;
+    margin: 0 auto 30px auto;
+}
+
+/* الصفوف */
+.form-elem {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+/* النص اللي على الشمال */
+.form-elem > label {
+    display: inline-block;
+    width: 28%;          
+    font-weight: bold;
+    vertical-align:middle;
+}
+
+/* تنسيق مشترك لكل حقول الإدخال */
+.form-elem input, 
+.form-elem textarea {
+    display: inline-block;
+    height: 28px;        
+    border: 1px solid #999999;
+    border-radius: 2px;
+    vertical-align:middle;
+}
+
+
+.form-elem .full-input {
+    width: 65%;
+}
+.form-elem .short-input{
+    width: 30%;
+}
+
+.form-elem .secondry-input {
+    width: 30%; 
+    margin-right: 4%;
+}
+
+.form-elem .secondry-input:last-child {
+    margin-right: 0;
+}
+
+.form-elem textarea {
+    height: 65px;
+}
+
+.radio-group, .checkbox-group {
+    display: inline-block;
+    width: 65%;
+    vertical-align: middle;
+}
+
+.checkbox-group div {
+    margin-bottom: 8px;
+}
+
+.inline-label {
+    font-weight: normal;
+    display: inline-block;
+    margin-left: 5px;
+    margin-right: 15px;
+}
+
+.submit-btn {
+    padding-left: 28%; 
+    margin-top: 20px;
+}
+
+.submit-btn button {
+    background-color: #e0e0e0;
+    border: 1px solid #adadad;
+    padding: 6px 20px;
+    cursor: pointer;
+    font-size: 14px;
+}

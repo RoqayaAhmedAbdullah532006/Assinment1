@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css"> 
+  <title>Doctor Appointment Form</title>
+</head>
+<body>
+<!--هنقسم الشاشة لقسمين واحد للصورة و واحد ل الفورم-->
+<div class="Form-page">
+  <!--قسم الصورة -->
+  <div class="doctor-img">
+      <img src="img/1.jpeg" alt="doctor">
+  </div>
+<!--قسم الفورم -->
+  <div class="appointment-form">
+     <h2>Doctor Appointment Form</h2>
+     <!--قسم  الخط الاحمر اللى تحت الكلام هنعمله قسم فاضي بس هنديله خلفية حمراء وعرض  -->
+     <div class="form-divider"></div>
+    <!--قسم عناصر الفورم -->
+     <form action="">
+       <!--هنسمي كل اقسام العناصر بنفس الاسم -->
+       <div class="form-elem">
+        <!--قسم الخاص بالتاريخ -->
+          <label>Appointment Date</label>
+          <input type="date" class="short-input">
+       </div>
+       <!--قسم الخاص بالوقت -->
+       <div class="form-elem">
+          <label>Appointment Time</label>
+          <!-- sort-input عشان اخلي الخانة صغيرة عن الباقي -->
+          <input type="time" class="short-input">
+       </div>
+       <!--قسم الخاص الاسم هنقسمه لاتنين انبت احد للاسم الاول والتاني للاسم الاخير -->
+       <div class="form-elem">
+          <label>Name</label>
+          <!--قسم الخاص خانة الاسماء هنسميها مثلا  اي اسم وليكن secondry-input -->
+          <input type="text" class="secondry-input" placeholder="First">
+          <input type="text" class="secondry-input" placeholder="Last">
+       </div>
+
+       <div class="form-elem">
+        <!--قسم الخاص الجندر -->
+          <label>Gender</label>
+          <div class="radio-group">
+             <input type="radio" name="gender" value="male"> 
+             <span class="inline-label">Male</span>
+             <input type="radio" name="gender" value="female"> 
+             <span class="inline-label">Female</span>
+          </div>
+       </div>
+       <!--قسم الخاص رقم التلفون  -->
+       <div class="form-elem">
+          <label>Phone</label>
+          <input type="text" class="short-input" placeholder="###-###-####">
+       </div>
+       <!--قسم الخاص العنوان  -->
+       <div class="form-elem">
+          <label>Address</label>
+          <input type="text" class="secondry-input" placeholder="City">
+          <input type="text" class="secondry-input" placeholder="State">
+       </div>
+       <!--قسم الخاص المكان اللى هاخد في تكست  -->
+       <div class="form-elem">
+          <label>Your Query</label>
+          <!--Full-input الخانة هتبقا اكبر من بتاعت الوقت   -->
+          <textarea class="full-input"></textarea>
+       </div>
+       <!--قسم الخاص الشيك بوكس -->
+       <div class="form-elem">
+          <label>Appointment Type</label>
+          <!--هنقسمه من جوا لكذا قسم لكل اختيار-->
+          <div class="checkbox-group">
+              <div>
+                  <h3>Select which appoinment type(s) you require</h3>
+                  <input type="checkbox" name="appoinment-type" value="Cervix">
+                  <span class="inline-label">Cervix checkup</span>
+              </div>
+              <div>
+                  <input type="checkbox" name="appoinment-type" value="Heart">
+                  <span class="inline-label">Heart checkup</span>
+              </div>
+              <div>
+                  <input type="checkbox" name="appoinment-type" value="Eye">
+                  <span class="inline-label">Eye checkup</span>
+              </div>
+              <div>
+                  <input type="checkbox" name="appoinment-type" value="Hearing">
+                  <span class="inline-label">Hearing Test</span>
+              </div>
+          </div>
+       </div>
+
+       <div class="submit-btn">
+          <button type="submit">Submit</button>
+       </div>
+    </form>
+  </div>
+
+</div>
+
+</body>
+</html>
